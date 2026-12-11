@@ -57,7 +57,7 @@ Not included: Zenmap, Ndiff and the man pages. Ncat's own list of trusted CA cer
 
 ## Default or slim
 
-Nmap's default image adds no other tools, so `latest` and `slim` are the same image, with the contents listed above. Use `latest` to run it and the `slim` tags as a base for your own image.
+Nmap's default image adds no other tools, so `latest` and `slim` are the same image, with the contents listed above. Use `latest` to run it and the `slim` tags as a base for your own image. The default image of [sslscan](https://github.com/randomcontainers/sslscan) includes this build of Nmap.
 
 ## Tags
 
